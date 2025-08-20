@@ -1,0 +1,6 @@
+flask
+flask-socketio
+requests
+python-telegram-bot
+beautifulsoup4
+eventlet
